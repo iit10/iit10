@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hi I'm Omar 👋
+I’m learning to build Python web apps, starting with a climbing community app.
 <!--
 **iit10/iit10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
