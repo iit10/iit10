@@ -42,4 +42,4 @@ Ontario College Advanced Diploma program covering object-oriented programming, f
 
 ## 🧩 What I'm practicing
 
-Python data structures and algorithms through NeetCode, alongside building projects with Git.
+Python data structures and algorithms through [NeetCode](https://neetcode.io/user/CrimsonStrawhat208), alongside building projects with Git.
