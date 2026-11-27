@@ -1,19 +1,27 @@
 <h1 align="center">Omar Romero</h1>
 <p align="center"><strong>Python · Web & Mobile Development · Bouldering</strong></p>
-<p align="center"><a href="https://github.com/iit10/portfolio">Portfolio</a> · <a href="https://github.com/iit10/capstoneshared">SnapCal</a> · <a href="https://github.com/iit10/COMP3097-PROJECT/tree/main/TaskTrack">TaskTrack</a></p>
+<p align="center">
+  <a href="https://github.com/iit10/portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/iit10/capstoneshared"><img alt="SnapCal" src="https://img.shields.io/badge/SnapCal-0F766E?style=for-the-badge"></a>
+  <a href="https://github.com/iit10/COMP3097-PROJECT/tree/main/TaskTrack"><img alt="TaskTrack" src="https://img.shields.io/badge/TaskTrack-7C3AED?style=for-the-badge&amp;logo=swift&amp;logoColor=white"></a>
+  <a href="https://neetcode.io/user/CrimsonStrawhat208"><img alt="NeetCode" src="https://img.shields.io/badge/NeetCode-334155?style=for-the-badge"></a>
+</p>
 
 I'm focusing on Python and building web apps I can try with real users. My coursework spans web development, databases, and mobile projects for iOS and Android.
 
 ## 🛠️ Languages & tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
+**Languages**
 
-**Coursework and project tools:** Java, C#, C++, HTML, CSS, Node.js, Express, Angular, SwiftUI, Git and GitHub.
+![Python](https://img.shields.io/badge/Python-172554?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-172554?style=flat&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-172554?style=flat&logo=typescript&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-172554?style=flat&logo=swift&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-172554?style=flat&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-172554?style=flat&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-172554?style=flat&logo=dotnet&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-172554?style=flat&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-172554?style=flat)
+
+**Web & mobile**
+
+![HTML](https://img.shields.io/badge/HTML-172554?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-172554?style=flat&logo=css&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-172554?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-172554?style=flat&logo=express&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-172554?style=flat&logo=angular&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-172554?style=flat&logo=swift&logoColor=white) ![Android](https://img.shields.io/badge/Android-172554?style=flat&logo=android&logoColor=white)
+
+**Version control**
+
+![Git](https://img.shields.io/badge/Git-172554?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-172554?style=flat&logo=github&logoColor=white)
 
 ## 📱 Featured project · SnapCal
 
@@ -43,3 +51,10 @@ Ontario College Advanced Diploma program covering object-oriented programming, f
 ## 🧩 What I'm practicing
 
 Python data structures and algorithms through [NeetCode](https://neetcode.io/user/CrimsonStrawhat208), alongside building projects with Git.
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img alt="Languages across my public GitHub repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iit10&amp;theme=tokyonight&amp;layout=compact" width="330">
+  <img alt="My GitHub contribution streak and totals" src="https://streak-stats.demolab.com?user=iit10&amp;theme=tokyonight" width="420">
+</p>
